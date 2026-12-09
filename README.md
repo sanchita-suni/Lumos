@@ -198,7 +198,7 @@ Measured with the in-app debug overlay (tap the **speedometer icon** in the top-
 
 | Phone | SoC | Model | FPS (end-to-end) | Inference (ms) | Pre / post (ms) |
 |---|---|---|---:|---:|---:|
-| Samsung SM-S942B (Android 17) | Samsung Exynos (s5e9965) | INT8, 320, LiteRT built-in CPU kernels, 4 threads | 8–9 | 90–100 | 1.5–2 / 0.2 |
+| Samsung SM-S942B (Android 17) | Samsung Exynos (s5e9965) | INT8, 320, LiteRT CPU, 4 threads | 8–9 | 90–100 | 1.5–2 / 0.2 |
 
 ## 6. Build and run
 
