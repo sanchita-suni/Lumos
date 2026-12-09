@@ -258,3 +258,7 @@ The first version of Lumos was built with my team of four at **Hackoween 2025**,
 - [tflite_flutter](https://pub.dev/packages/tflite_flutter) / Google AI Edge LiteRT
 - [flutter_tts](https://pub.dev/packages/flutter_tts), [camera](https://pub.dev/packages/camera), [vibration](https://pub.dev/packages/vibration), [wakelock_plus](https://pub.dev/packages/wakelock_plus)
 - [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2) (planned)
+
+## License
+
+Lumos is released under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0), because the detector is trained with, and derived from, [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics), which is AGPL-3.0. The Open Images annotations used for training are CC BY 4.0 (Google LLC), and the images are listed as CC BY 2.0. See [Dataset](#3-dataset-lumos-nav).
