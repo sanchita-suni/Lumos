@@ -1,0 +1,101 @@
+{
+  "source": "lumos-nav val image 01f26ca52e27a8d9 (Open Images, CC BY 2.0)",
+  "model": "model.tflite",
+  "frame_width": 640,
+  "frame_height": 480,
+  "input_size": 320,
+  "output_shape": [
+    1,
+    19,
+    2100
+  ],
+  "output_dtype": "int8",
+  "output_scale": 0.0047932700254023075,
+  "output_zero_point": -107,
+  "conf": 0.4,
+  "iou": 0.45,
+  "max_det": 30,
+  "labels": [
+    "person",
+    "bicycle",
+    "car",
+    "motorcycle",
+    "bus",
+    "truck",
+    "traffic light",
+    "traffic sign",
+    "street light",
+    "bench",
+    "chair",
+    "table",
+    "dog",
+    "stairs",
+    "door"
+  ],
+  "expected": [
+    {
+      "label": "person",
+      "score": 0.857995331287384,
+      "left": 0.49131016731262206,
+      "top": 0.3733750661214193,
+      "right": 0.8028726577758789,
+      "bottom": 0.9805226643880208
+    },
+    {
+      "label": "table",
+      "score": 0.766923189163208,
+      "left": 0.0,
+      "top": 0.7760097503662109,
+      "right": 0.5128798961639405,
+      "bottom": 0.9996957143147787
+    },
+    {
+      "label": "table",
+      "score": 0.766923189163208,
+      "left": 0.5080865859985352,
+      "top": 0.6673622767130534,
+      "right": 0.9586540222167969,
+      "bottom": 0.993304697672526
+    },
+    {
+      "label": "person",
+      "score": 0.6470914483070374,
+      "left": 0.7046107292175293,
+      "top": 0.29668280283610027,
+      "right": 0.8196492195129395,
+      "bottom": 0.4692405064900716
+    },
+    {
+      "label": "person",
+      "score": 0.6470914483070374,
+      "left": 0.333132266998291,
+      "top": 0.2775096893310547,
+      "right": 0.5584159851074219,
+      "bottom": 0.8079649607340494
+    },
+    {
+      "label": "person",
+      "score": 0.5032933354377747,
+      "left": 0.31875245571136473,
+      "top": 0.2327725092569987,
+      "right": 0.3810649633407593,
+      "bottom": 0.3669840494791667
+    },
+    {
+      "label": "person",
+      "score": 0.5032933354377747,
+      "left": 0.7022140979766845,
+      "top": 0.3382244110107422,
+      "right": 0.9466709136962891,
+      "bottom": 0.6705577850341797
+    },
+    {
+      "label": "person",
+      "score": 0.5032933354377747,
+      "left": 0.0023966312408447267,
+      "top": 0.28709627787272135,
+      "right": 0.15098800659179687,
+      "bottom": 0.6449937184651693
+    }
+  ]
+}
