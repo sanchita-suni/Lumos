@@ -1,0 +1,5 @@
+{
+  "file": "lumos_int8_full.tflite",
+  "asset": "assets/model.tflite",
+  "reason": "full INT8 (int8 input/output), val-calibrated; 11.5 MB vs 22.4 MB FP16 for -0.013 val mAP@0.5 vs PyTorch"
+}

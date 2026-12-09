@@ -1,0 +1,113 @@
+{
+  "train": {
+    "images": 28344,
+    "instances": {
+      "person": 35299,
+      "bicycle": 5441,
+      "car": 10090,
+      "motorcycle": 4751,
+      "bus": 4247,
+      "truck": 3711,
+      "traffic light": 7411,
+      "traffic sign": 5171,
+      "street light": 10100,
+      "bench": 4850,
+      "chair": 13443,
+      "table": 5153,
+      "dog": 3484,
+      "stairs": 3031,
+      "door": 3765
+    },
+    "images_with_class": {
+      "person": 8674,
+      "bicycle": 2509,
+      "car": 3231,
+      "motorcycle": 2531,
+      "bus": 2538,
+      "truck": 2513,
+      "traffic light": 1769,
+      "traffic sign": 2510,
+      "street light": 2514,
+      "bench": 2512,
+      "chair": 2736,
+      "table": 2498,
+      "dog": 2524,
+      "stairs": 2498,
+      "door": 2561
+    }
+  },
+  "val": {
+    "images": 1204,
+    "instances": {
+      "person": 1186,
+      "bicycle": 248,
+      "car": 444,
+      "motorcycle": 117,
+      "bus": 66,
+      "truck": 189,
+      "traffic light": 33,
+      "traffic sign": 19,
+      "street light": 41,
+      "bench": 6,
+      "chair": 433,
+      "table": 383,
+      "dog": 278,
+      "stairs": 28,
+      "door": 154
+    },
+    "images_with_class": {
+      "person": 369,
+      "bicycle": 141,
+      "car": 238,
+      "motorcycle": 81,
+      "bus": 51,
+      "truck": 160,
+      "traffic light": 14,
+      "traffic sign": 17,
+      "street light": 16,
+      "bench": 3,
+      "chair": 145,
+      "table": 225,
+      "dog": 235,
+      "stairs": 21,
+      "door": 104
+    }
+  },
+  "test": {
+    "images": 3181,
+    "instances": {
+      "person": 3226,
+      "bicycle": 633,
+      "car": 1008,
+      "motorcycle": 631,
+      "bus": 375,
+      "truck": 476,
+      "traffic light": 165,
+      "traffic sign": 198,
+      "street light": 354,
+      "bench": 15,
+      "chair": 1200,
+      "table": 724,
+      "dog": 487,
+      "stairs": 139,
+      "door": 585
+    },
+    "images_with_class": {
+      "person": 1046,
+      "bicycle": 402,
+      "car": 474,
+      "motorcycle": 401,
+      "bus": 267,
+      "truck": 401,
+      "traffic light": 70,
+      "traffic sign": 113,
+      "street light": 104,
+      "bench": 8,
+      "chair": 423,
+      "table": 401,
+      "dog": 400,
+      "stairs": 120,
+      "door": 406
+    }
+  }
+}

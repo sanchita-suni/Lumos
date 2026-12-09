@@ -1,0 +1,11 @@
+{
+  "imgsz": 320,
+  "calibration": "300 val images (seed 0), letterboxed RGB /255",
+  "size_mb": {
+    "lumos_fp16.tflite": 22.37,
+    "lumos_int8.tflite": 11.49,
+    "lumos_int8_dynamic.tflite": 11.4,
+    "lumos_int8_full.tflite": 11.49,
+    "best.pt": 22.49
+  }
+}

@@ -1,0 +1,15 @@
+person
+bicycle
+car
+motorcycle
+bus
+truck
+traffic light
+traffic sign
+street light
+bench
+chair
+table
+dog
+stairs
+door
