@@ -4,11 +4,6 @@
 
 Lumos is an Android app (Flutter) that watches the path ahead through the phone camera and speaks short alerts such as *"car ahead, left"* or *"stairs close, ahead"*. Detection runs fully on the phone with a YOLOv8s model I fine-tuned on 15 street and indoor obstacle classes and quantised to INT8 TFLite. There is no network connection, no account and no API key.
 
-<!-- Demo GIF: record a short walk with the debug overlay on, save as docs/demo.gif, then replace the line below with:
-<p align="center"><img src="docs/demo.gif" alt="Demo: Lumos announcing obstacles while walking" width="300"></p>
--->
-> 🎬 **Demo GIF:** _coming soon_
-
 <!-- Screenshots: save to docs/ and replace the placeholder row with:
 | ![Navigating](docs/screenshot_navigation.png) | ![Debug overlay](docs/screenshot_debug.png) | ![TalkBack](docs/screenshot_talkback.png) |
 -->
@@ -203,7 +198,7 @@ Measured with the in-app debug overlay (tap the **speedometer icon** in the top-
 
 | Phone | SoC | Model | FPS (end-to-end) | Inference (ms) | Pre / post (ms) |
 |---|---|---|---:|---:|---:|
-| _TODO_ | _TODO_ | INT8, 320 | _TODO_ | _TODO_ | _TODO_ |
+| Samsung SM-S942B (Android 17) | Samsung Exynos (s5e9965) | INT8, 320, LiteRT built-in CPU kernels, 4 threads | 8–9 | 90–100 | 1.5–2 / 0.2 |
 
 ## 6. Build and run
 
