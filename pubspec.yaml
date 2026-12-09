@@ -1,0 +1,29 @@
+name: lumos
+description: "Lumos: on-device obstacle detection with spoken alerts for visually impaired pedestrians."
+publish_to: 'none'
+
+version: 2.0.0+2
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.12.0+1
+  flutter_tts: ^4.2.5
+  tflite_flutter: ^0.12.1
+  vibration: ^3.1.8
+  wakelock_plus: ^1.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/model.tflite
+    - assets/labelmap.txt

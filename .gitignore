@@ -1,0 +1,98 @@
+# ---------------------------------------------------------------------------
+# Secrets: never commit
+# ---------------------------------------------------------------------------
+.env
+.env.*
+*.env
+secrets/
+secrets.*
+*.secret
+*.keystore
+*.jks
+key.properties
+google-services.json
+GoogleService-Info.plist
+dart_defines*.json
+
+# ---------------------------------------------------------------------------
+# ML data, weights and experiment outputs (large / regenerable)
+# ---------------------------------------------------------------------------
+datasets/
+*.pt
+*.onnx
+*.npy
+*_saved_model/
+models_archive/
+exports/
+calibration_image_sample_data_*
+*.log
+*.err
+
+# Keep the training curves and plots, drop everything else under runs/
+runs/*
+!runs/lumos-nav/
+runs/lumos-nav/*
+!runs/lumos-nav/results.csv
+!runs/lumos-nav/args.yaml
+!runs/lumos-nav/*.png
+!runs/lumos-nav/*.jpg
+
+# Python
+__pycache__/
+*.pyc
+.venv*/
+venv/
+
+# ---------------------------------------------------------------------------
+# Flutter / Dart
+# ---------------------------------------------------------------------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+**/doc/api/
+app.*.symbols
+app.*.map.json
+
+# Android
+android/.gradle/
+android/captures/
+android/local.properties
+android/app/debug
+android/app/profile
+android/app/release
+android/**/GeneratedPluginRegistrant.java
+android/**/gradle-wrapper.jar
+*.iml
+
+# iOS / macOS
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/ephemeral/
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/macos/Flutter/ephemeral/
+**/xcuserdata/
+
+# Linux / Windows desktop
+**/linux/flutter/ephemeral/
+**/windows/flutter/ephemeral/
+
+# IDE / OS
+.idea/
+.vscode/
+*.ipr
+*.iws
+.history
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+migrate_working_dir/
+
+android/.kotlin/
